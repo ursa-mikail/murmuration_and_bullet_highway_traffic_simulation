@@ -13,6 +13,28 @@ Postgres holds `layouts` (freeway configs, parameters as JSONB) and `runs` (lead
 The physics runs in the browser at 60 fps (a server round-trip per frame would add latency for no benefit); the backend owns configs and scores.
 Controls: speed slider (×0.1…×8, sub-stepped so dt ≤ 1/30 s regardless of speed), demand slider, Space = pause, ↑↓ = speed, drag = falcon.
 
+## Demos
+
+Animated GIFs of every simulation live in [`./gifs/`](./gifs/) (recorded from the real `sim.js`, seeded, so they are reproducible).
+
+### Murmuration
+| Emergent flocking, no leader | Falcon strike |
+|:--:|:--:|
+| ![Murmuration](./gifs/flock.gif) | ![Falcon strike](./gifs/falcon.gif) |
+| [`gifs/flock.gif`](./gifs/flock.gif) | [`gifs/falcon.gif`](./gifs/falcon.gif) |
+
+### Freeway layouts
+| The Halo | Orbital | Cogwheel |
+|:--:|:--:|:--:|
+| ![The Halo](./gifs/halo.gif) | ![Orbital](./gifs/orbital.gif) | ![Cogwheel](./gifs/cogwheel.gif) |
+| [`gifs/halo.gif`](./gifs/halo.gif) | [`gifs/orbital.gif`](./gifs/orbital.gif) | [`gifs/cogwheel.gif`](./gifs/cogwheel.gif) |
+
+![The Spine](./gifs/spine.gif)
+[`gifs/spine.gif`](./gifs/spine.gif)
+
+![Express](./gifs/express.gif)
+[`gifs/express.gif`](./gifs/express.gif)
+
 ---
 ## 1. Murmuration (random, emergent)
 Bird *i* has position **x**ᵢ, velocity **v**ᵢ. Neighbours Nᵢ = up to 14 birds within r=60 (a cap approximates the *topological* ≈7 neighbour rule observed in starlings). Acceleration:
